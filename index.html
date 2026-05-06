@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sleep Tracker | Rest Well</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Sleep Tracker</h1>
+            <p id="trend-insight">Start tracking to see your trends!</p>
+        </header>
+
+        <section class="stats-grid">
+            <div class="stat-card">
+                <h3>Total Records</h3>
+                <p id="total-count">0</p>
+            </div>
+            <div class="stat-card">
+                <h3>Avg. Duration</h3>
+                <p id="avg-duration">0h 0m</p>
+            </div>
+            <div class="stat-card">
+                <h3>Goal (8h)</h3>
+                <div class="progress-bar">
+                    <div id="goal-progress" class="progress-fill"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="form-section">
+            <form id="sleep-form">
+                <div class="input-group">
+                    <label>Bedtime</label>
+                    <input type="time" id="bedtime" required>
+                </div>
+                <div class="input-group">
+                    <label>Wake-up Time</label>
+                    <input type="time" id="waketime" required>
+                </div>
+                <div class="input-group">
+                    <label>Quality</label>
+                    <select id="quality">
+                        <option value="Poor">Poor 😫</option>
+                        <option value="Fair">Fair 😐</option>
+                        <option value="Good">Good 🙂</option>
+                        <option value="Excellent">Excellent 😴</option>
+                    </select>
+                </div>
+                <div class="input-group full-width">
+                    <label>Notes</label>
+                    <textarea id="notes" placeholder="How did you feel?"></textarea>
+                </div>
+                <button type="submit" id="save-btn">Save Sleep Record</button>
+            </form>
+        </section>
+
+        <section class="history-section">
+            <div class="history-header">
+                <h2>Sleep History</h2>
+                <button id="clear-all" class="danger-btn">Clear All</button>
+            </div>
+            <div id="records-list" class="records-container">
+                </div>
+        </section>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
